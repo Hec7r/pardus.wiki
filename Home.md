@@ -1,14 +1,39 @@
-## Welcome to the pardus wiki!
+# Welcome to the pardus wiki!
 ***
 
-labeling the desktop computers (pantherB, 
-connecting mouse and keyboard to desktop computer
-insert flash drive
-go to boot up menu (f11)
-enter setup 
-startup 
-install 
-press 1) Continue
-exit shell 
+### Bibble (Desktop 2)
+ 
+### Set keyboard and language preferences (English)
+### Set time and date 
+### Username: panther
+### Password : p4nth3r
+### Base Environment: Server
+### complete Software and system settings 
+### Begin Installation/Download
+### Reboot system 
 
+
+***
+### Chelsea (Desktop 3)
+### Set keyboard and language preferences (English)
+### Set time and date 
+### Username: panther
+### Password : p4nth3r
+### Base Environment: Server
+### complete Software and system settings 
+### Begin Installation/Download
+### Reboot system 
+
+***
+### (Desktop 4)
+### Set keyboard and language preferences (English)
+### Set time and date 
+### Username: panther
+### Password : p4nth3r
+### Base Environment: Server
+### complete Software and system settings 
+### Begin Installation/Download
+### Reboot system 
+
+***
 
