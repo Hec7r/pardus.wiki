@@ -1,7 +1,6 @@
 # Welcome to the pardus wiki!
 ***
-
-### Bibble (Desktop 2)
+## Bibble (Desktop 2)
  
 ### Set keyboard and language preferences (English)
 ### Set time and date 
@@ -14,7 +13,7 @@
 
 
 ***
-### Chelsea (Desktop 3)
+## Chelsea (Desktop 3)
 ### Set keyboard and language preferences (English)
 ### Set time and date 
 ### Username: panther
@@ -25,7 +24,8 @@
 ### Reboot system 
 
 ***
-### (Desktop 4)
+## Dexter (Desktop 4)
+### Deleted login paschalcs
 ### Set keyboard and language preferences (English)
 ### Set time and date 
 ### Username: panther
@@ -36,4 +36,9 @@
 ### Reboot system 
 
 ***
-
+## Admin (Desktop 1)
+### Device Name: Allan
+### Password: p4nth3r
+### Add additional "Standard" user
+### Username: panther
+### Password : p4nth3r
